@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# workbuddy 工作目录（含视频备份，勿上传）
+.workbuddy/
+
+# misc
+.DS_Store
+*.log
+
+# workbuddy 应用状态文件
+*.genie
